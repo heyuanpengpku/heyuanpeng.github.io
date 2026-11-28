@@ -1,5 +1,6 @@
 /* Yuanpeng He — an editorial academic homepage. */
 :root {
+  color-scheme: light;
   --paper: #f8f7f4;
   --surface: #fff;
   --ink: #242925;
@@ -1857,6 +1858,89 @@ button:focus-visible .link-arrow {
   }
   .publication-row:hover {
     background-color: rgba(139, 40, 56, 0.025);
+  }
+}
+/* Automatic night palette; keep scientific figures in their original colors. */
+@media screen {
+  html[data-theme="dark"] {
+    color-scheme: dark;
+    --paper: #171a1d;
+    --surface: #22262b;
+    --ink: #eeeae4;
+    --muted: #b1b6b4;
+    --line: #3c4247;
+    --accent: #eea3b2;
+    --accent-soft: #3b2830;
+  }
+  html[data-theme="dark"] ::selection {
+    background: #673547;
+    color: #fff;
+  }
+  html[data-theme="dark"] .site-header {
+    background: rgba(23, 26, 29, 0.7);
+    border-bottom-color: var(--line);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.04);
+  }
+  html[data-theme="dark"] .site-header.is-scrolled {
+    background: rgba(23, 26, 29, 0.82);
+    box-shadow: 0 8px 28px rgba(0, 0, 0, 0.2);
+  }
+  html[data-theme="dark"] .desktop-nav a::before {
+    background: rgba(34, 38, 43, 0.35);
+    border-color: transparent;
+  }
+  html[data-theme="dark"] .desktop-nav a:hover::before,
+  html[data-theme="dark"] .desktop-nav a:focus-visible::before,
+  html[data-theme="dark"] .desktop-nav a[aria-current]::before,
+  html[data-theme="dark"] .mobile-nav,
+  html[data-theme="dark"] .language-button,
+  html[data-theme="dark"] .work-nav button {
+    background: var(--surface);
+    border-color: var(--line);
+    box-shadow: none;
+  }
+  html[data-theme="dark"] .button-primary {
+    background-color: #9f3c50;
+    border-color: #b85268;
+  }
+  html[data-theme="dark"] .button-primary:hover,
+  html[data-theme="dark"] .button-primary:focus-visible {
+    background-color: #b34a60;
+    border-color: #ce7387;
+  }
+  html[data-theme="dark"] .year-filters button[aria-pressed="true"] {
+    color: var(--paper);
+  }
+  html[data-theme="dark"] .portrait-frame {
+    background: var(--surface);
+    border-color: var(--line);
+  }
+  html[data-theme="dark"] .portrait-frame::before {
+    background: linear-gradient(145deg, #393038, #2b3439);
+  }
+  html[data-theme="dark"] .paper-cover {
+    background: linear-gradient(145deg, #3b2830, #22262b 70%);
+  }
+  html[data-theme="dark"] .image-arrow {
+    background: rgba(23, 26, 29, 0.94);
+    color: var(--ink);
+  }
+  html[data-theme="dark"] .service-wordmarks {
+    color: var(--muted);
+  }
+  html[data-theme="dark"] .paper-search,
+  html[data-theme="dark"] .contact-email {
+    border-bottom-color: var(--line);
+  }
+  html[data-theme="dark"] .publication-row:hover,
+  html[data-theme="dark"] .publication-row:focus-within {
+    background-color: rgba(238, 163, 178, 0.045);
+  }
+}
+@media screen and (prefers-reduced-transparency: reduce), screen and (prefers-contrast: more) {
+  html[data-theme="dark"] .site-header,
+  html[data-theme="dark"] .site-header.is-scrolled {
+    background: var(--paper);
   }
 }
 @media (prefers-reduced-transparency: reduce), (prefers-contrast: more) {

@@ -17,6 +17,7 @@
   <script>
     try { var language = localStorage.getItem('site-lang'); if (language === 'zh') { document.documentElement.dataset.language = 'zh'; document.documentElement.lang = 'zh-CN'; } } catch (e) {}
   </script>
+  <script src="{{ '/assets/js/theme.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
   <link rel="stylesheet" href="{{ '/assets/css/academic.css' | relative_url }}?v={{ site.time | date: '%s' }}">
   <script src="{{ '/assets/js/academic.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
   <script src="{{ '/assets/js/selected-work.js' | relative_url }}" defer></script>
