@@ -11,9 +11,25 @@
       "CCF A"
     ],
     "featured": true,
-    "featured_order": 4,
+    "featured_order": 5,
     "category_en": "Spaceborne lidar",
     "category_zh": "星载激光雷达"
+  },
+  {
+    "id": "paper-41",
+    "title": "Beyond Binary Selection: Fuzzy Granular Routing for Audio–Visual Test-Time Adaptation",
+    "url": null,
+    "image": "images/covers/2027-aaai-fgr.png",
+    "year": 2027,
+    "badge": "AAAI 2027",
+    "venue": "AAAI Conference on Artificial Intelligence (2027).",
+    "tags": [
+      "CCF A"
+    ],
+    "featured": true,
+    "featured_order": 3,
+    "category_en": "Audio–visual adaptation",
+    "category_zh": "视听测试时适应"
   },
   {
     "id": "paper-39",
@@ -65,7 +81,7 @@
     "paper": "https://openreview.net/forum?id=MP758ZsHYv",
     "code": "https://github.com/llj110/BAT3R",
     "featured": true,
-    "featured_order": 3,
+    "featured_order": 4,
     "category_en": "Spatial intelligence",
     "category_zh": "空间智能"
   },
@@ -211,7 +227,7 @@
     "summary_zh": "面向半监督医学图像分割的证据原型学习。",
     "category_en": "Medical image analysis",
     "category_zh": "医学影像分析",
-    "featured_order": 5
+    "featured_order": 6
   },
   {
     "id": "paper-16",
