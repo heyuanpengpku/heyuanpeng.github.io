@@ -17,7 +17,7 @@
   },
   {
     "id": "paper-41",
-    "title": "Beyond Binary Selection: Fuzzy Granular Routing for Audio–Visual Test-Time Adaptation",
+    "title": "Beyond Binary Selection: Fuzzy Granular Routing for Audio-Visual Test-Time Adaptation",
     "url": null,
     "image": "images/covers/2027-aaai-fgr.png",
     "year": 2027,
@@ -28,7 +28,7 @@
     ],
     "featured": true,
     "featured_order": 3,
-    "category_en": "Audio–visual adaptation",
+    "category_en": "Audio-visual adaptation",
     "category_zh": "视听测试时适应"
   },
   {
