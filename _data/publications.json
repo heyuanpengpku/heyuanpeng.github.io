@@ -1,5 +1,37 @@
 [
   {
+    "id": "paper-42",
+    "title": "BrowseComp-V³: A Visual, Vertical, and Verifiable Benchmark for Multimodal Browsing Agents",
+    "url": "https://openreview.net/forum?id=sWeIACQ9IK",
+    "image": "images/covers/2027-iclr-browsecomp-v3.png",
+    "year": 2027,
+    "badge": "ICLR 2027",
+    "venue": "International Conference on Learning Representations (2027).",
+    "tags": []
+  },
+  {
+    "id": "paper-43",
+    "title": "CalibHyper: Chance-Corrected Relational Hypergraphs for Few-Shot Molecular Property Prediction",
+    "url": "https://arxiv.org/abs/2609.33342",
+    "image": "images/covers/2027-iclr-calibhyper.jpg",
+    "year": 2027,
+    "badge": "ICLR 2027",
+    "venue": "International Conference on Learning Representations (2027).",
+    "tags": []
+  },
+  {
+    "id": "paper-44",
+    "title": "Towards Multi-Treatment Task Learning and Subclass Balancing for Medication Recommendation",
+    "url": null,
+    "image": "images/covers/2027-tois-medication.jpg",
+    "year": 2027,
+    "badge": "TOIS 2027",
+    "venue": "ACM Transactions on Information Systems (2027).",
+    "tags": [
+      "CCF A"
+    ]
+  },
+  {
     "id": "paper-38",
     "title": "The Floor Is Not the Limit: Recovering Atmospheric Backscatter from Spaceborne Lidar via Physics-Aligned Encoding",
     "url": null,
