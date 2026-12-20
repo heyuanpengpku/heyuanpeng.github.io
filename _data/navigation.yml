@@ -4,7 +4,7 @@ main:
     title_zh: "关于我"
     url: "#about-me"
 
-  - title: "Selected work"
+  - title: "Selected Work"
     title_zh: "代表性研究"
     url: "#selected-work"
 
