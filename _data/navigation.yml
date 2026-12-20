@@ -1,6 +1,6 @@
 # Shared labels for navigation menus and the main section headings.
 main:
-  - title: "About me"
+  - title: "About Me"
     title_zh: "关于我"
     url: "#about-me"
 
@@ -16,7 +16,7 @@ main:
     title_zh: "教育与科研"
     url: "#educations"
 
-  - title: "Honors & service"
+  - title: "Honors & Service"
     title_zh: "荣誉与服务"
     url: "#honors"
 
