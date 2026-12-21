@@ -1,0 +1,12 @@
+<div class="paper-links">
+  {%- if include.paper.image -%}
+    <a class="figure-link" href="{{ include.paper.image | relative_url }}" target="_blank" rel="noopener noreferrer"><span class="lang-en">Figure</span><span class="lang-zh">查看主图</span> ⤢</a>
+  {%- endif -%}
+  {%- if include.paper.project -%}
+    <a href="{{ include.paper.project }}" target="_blank" rel="noopener noreferrer">Project <span class="link-arrow" aria-hidden="true">↗</span></a>
+    <a href="{{ include.paper.paper }}" target="_blank" rel="noopener noreferrer">Paper <span class="link-arrow" aria-hidden="true">↗</span></a>
+    <a href="{{ include.paper.code }}" target="_blank" rel="noopener noreferrer">Code <span class="link-arrow" aria-hidden="true">↗</span></a>
+  {%- elsif include.paper.url -%}
+    <a href="{{ include.paper.url }}" target="_blank" rel="noopener noreferrer">Paper <span class="link-arrow" aria-hidden="true">↗</span></a>
+  {%- endif -%}
+</div>

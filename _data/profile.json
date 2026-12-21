@@ -15,96 +15,119 @@
   ],
   "honors": [
     {
-      "en": "Huawei Scholarship for PhD Students (2026, School of Computer Science, Peking University, ￥20000)",
-      "zh": "计算机学院华为奖学金(博士,2026,北京大学,￥20000)"
+      "en": "Huawei Scholarship for PhD Students (School of Computer Science, Peking University, ￥20000)",
+      "zh": "计算机学院华为奖学金(博士,北京大学,￥20000)",
+      "year": 2026
     },
     {
-      "en": "Merit Student Award (2026, Peking University)",
-      "zh": "三好学生(2026,北京大学)"
+      "en": "Merit Student Award (Peking University)",
+      "zh": "三好学生(北京大学)",
+      "year": 2026
     },
     {
-      "en": "**National Scholarship** of P. R. China for Graduate Students (2025, Peking University, ￥30000, ~Top 2%)",
-      "zh": "**国家奖学金**(研究生,2025,北京大学,￥30000,约前 2%)"
+      "en": "**National Scholarship** of P. R. China for Graduate Students (Peking University, ￥30000, ~Top 2%)",
+      "zh": "**国家奖学金**(研究生,北京大学,￥30000,约前 2%)",
+      "year": 2025
     },
     {
-      "en": "Merit Student Award (2025, Peking University)",
-      "zh": "三好学生(2025,北京大学)"
+      "en": "Merit Student Award (Peking University)",
+      "zh": "三好学生(北京大学)",
+      "year": 2025
     },
     {
-      "en": "Outstanding Scientific Research Award (2024, Peking University)",
-      "zh": "优秀科研奖(2024,北京大学)"
+      "en": "Outstanding Scientific Research Award (Peking University)",
+      "zh": "优秀科研奖(北京大学)",
+      "year": 2024
     },
     {
-      "en": "**Gold Award**, China International College Students’ Innovation Competition (2023)",
-      "zh": "**中国国际大学生创新大赛金奖**（2023）"
+      "en": "**Gold Award**, China International College Students’ Innovation Competition ",
+      "zh": "**中国国际大学生创新大赛金奖**",
+      "year": 2023
     },
     {
-      "en": "Outstanding Graduates of Colleges and Universities Award in Chongqing (2023, Chongqing Municipal Education Commission)",
-      "zh": "重庆市普通高等学校优秀毕业生(2023,重庆市教育委员会)"
+      "en": "Outstanding Graduates of Colleges and Universities Award in Chongqing (Chongqing Municipal Education Commission)",
+      "zh": "重庆市普通高等学校优秀毕业生(重庆市教育委员会)",
+      "year": 2023
     },
     {
-      "en": "Outstanding Graduates Award (2023, Southwest University)",
-      "zh": "优秀毕业生(2023,西南大学)"
+      "en": "Outstanding Graduates Award (Southwest University)",
+      "zh": "优秀毕业生(西南大学)",
+      "year": 2023
     },
     {
-      "en": "Xiaomi Grand Scholarship (2023, Southwest University, ￥20000)",
-      "zh": "小米特等奖学金(2023,西南大学,￥20000)"
+      "en": "Xiaomi Grand Scholarship (Southwest University, ￥20000)",
+      "zh": "小米特等奖学金(西南大学,￥20000)",
+      "year": 2023
     },
     {
-      "en": "**National Scholarship** of P. R. China for Undergraduate Students (2022, Southwest University, ￥8000, ~Top 1%)",
-      "zh": "**国家奖学金**(本科生,2022,西南大学,￥8000,约前 1%)"
+      "en": "**National Scholarship** of P. R. China for Undergraduate Students (Southwest University, ￥8000, ~Top 1%)",
+      "zh": "**国家奖学金**(本科生,西南大学,￥8000,约前 1%)",
+      "year": 2022
     },
     {
-      "en": "Merit Student Award (2022, Southwest University)",
-      "zh": "三好学生(2022,西南大学)"
+      "en": "Merit Student Award (Southwest University)",
+      "zh": "三好学生(西南大学)",
+      "year": 2022
     },
     {
-      "en": "Academic Technology Award (2022, Southwest University)",
-      "zh": "学术科技奖(2022,西南大学)"
+      "en": "Academic Technology Award (Southwest University)",
+      "zh": "学术科技奖(西南大学)",
+      "year": 2022
     },
     {
-      "en": "Innovation and Entrepreneurship Award (2022, Southwest University)",
-      "zh": "创新创业奖(2022,西南大学)"
+      "en": "Innovation and Entrepreneurship Award (Southwest University)",
+      "zh": "创新创业奖(西南大学)",
+      "year": 2022
     },
     {
-      "en": "Literary and Artistic Activities Award (2022, Southwest University)",
-      "zh": "文体活动奖(2022,西南大学)"
+      "en": "Literary and Artistic Activities Award (Southwest University)",
+      "zh": "文体活动奖(西南大学)",
+      "year": 2022
     },
     {
-      "en": "Advanced Individual Award for Innovation Capacity Enhancement (2022, Chongqing Municipal Education Commission)",
-      "zh": "创新能力提升先进个人(2022,重庆市教育委员会)"
+      "en": "Advanced Individual Award for Innovation Capacity Enhancement (Chongqing Municipal Education Commission)",
+      "zh": "创新能力提升先进个人(重庆市教育委员会)",
+      "year": 2022
     },
     {
-      "en": "First Prize Scholarship (2021, Southwest University, ￥5000, ~Top 2%)",
-      "zh": "一等奖学金(2021,西南大学,￥5000,约前 2%)"
+      "en": "First Prize Scholarship (Southwest University, ￥5000, ~Top 2%)",
+      "zh": "一等奖学金(西南大学,￥5000,约前 2%)",
+      "year": 2021
     },
     {
-      "en": "Merit Student Award (2021, Southwest University)",
-      "zh": "三好学生(2021,西南大学)"
+      "en": "Merit Student Award (Southwest University)",
+      "zh": "三好学生(西南大学)",
+      "year": 2021
     },
     {
-      "en": "Academic Technology Award (2021, Southwest University)",
-      "zh": "学术科技奖(2021,西南大学)"
+      "en": "Academic Technology Award (Southwest University)",
+      "zh": "学术科技奖(西南大学)",
+      "year": 2021
     },
     {
-      "en": "Innovation and Entrepreneurship Award (2021, Southwest University)",
-      "zh": "创新创业奖(2021,西南大学)"
+      "en": "Innovation and Entrepreneurship Award (Southwest University)",
+      "zh": "创新创业奖(西南大学)",
+      "year": 2021
     },
     {
-      "en": "Literary and Artistic Activities Award (2021, Southwest University)",
-      "zh": "文体活动奖(2021,西南大学)"
+      "en": "Literary and Artistic Activities Award (Southwest University)",
+      "zh": "文体活动奖(西南大学)",
+      "year": 2021
     },
     {
-      "en": "The Stars of Self-improvement of Chinese College Students (2021, The Communist Youth League of China, The Sole Recipient)",
-      "zh": "中国大学生自强之星(2021,中国共青团,唯一获评者)"
+      "en": "The Stars of Self-improvement of Chinese College Students (The Communist Youth League of China, The Sole Recipient)",
+      "zh": "中国大学生自强之星(中国共青团,唯一获评者)",
+      "year": 2021
     },
     {
-      "en": "Third Prize Scholarship (2020, Southwest University, ￥2000)",
-      "zh": "三等奖学金(2020,西南大学,￥2000)"
+      "en": "Third Prize Scholarship (Southwest University, ￥2000)",
+      "zh": "三等奖学金(西南大学,￥2000)",
+      "year": 2020
     },
     {
-      "en": "Academic Technology Award (2020, Southwest University)",
-      "zh": "学术科技奖(2020,西南大学)"
+      "en": "Academic Technology Award (Southwest University)",
+      "zh": "学术科技奖(西南大学)",
+      "year": 2020
     }
   ],
   "service": [
@@ -219,36 +242,38 @@
   ],
   "projects": [
     {
-      "en": "National Natural Science Foundation of China under Grant 62436006 (Participant)",
-      "zh": "国家自然科学基金项目 62436006(参与)"
+      "en": "National Natural Science Foundation of China",
+      "zh": "国家自然科学基金项目",
+      "role": "Participant",
+      "grants": [
+        "62436006",
+        "62192730",
+        "62192731"
+      ]
     },
     {
-      "en": "National Natural Science Foundation of China under Grant 62192730 (Participant)",
-      "zh": "国家自然科学基金项目 62192730(参与)"
+      "en": "National Key Research and Development Program of China",
+      "zh": "国家重点研发计划项目",
+      "role": "Participant",
+      "grants": [
+        "2023YFC3502900"
+      ]
     },
     {
-      "en": "National Natural Science Foundation of China under Grant 62192731 (Participant)",
-      "zh": "国家自然科学基金项目 62192731(参与)"
+      "en": "Science and Technology Development Fund, Macau SAR",
+      "zh": "澳门特别行政区科学技术发展基金",
+      "role": "Participant",
+      "grants": [
+        "0141/2023/RIA2",
+        "0193/2023/RIA3",
+        "0079/2025/AFJ"
+      ]
     },
     {
-      "en": "National Key Research and Development Program of China under Grant 2023YFC3502900 (Participant)",
-      "zh": "国家重点研发计划项目 2023YFC3502900(参与)"
-    },
-    {
-      "en": "Science and Technology Development Fund, Macau SAR, under Grant 0141/2023/RIA2 (Participant)",
-      "zh": "澳门特别行政区科学技术发展基金 0141/2023/RIA2(参与)"
-    },
-    {
-      "en": "Science and Technology Development Fund, Macau SAR, under Grant 0193/2023/RIA3 (Participant)",
-      "zh": "澳门特别行政区科学技术发展基金 0193/2023/RIA3(参与)"
-    },
-    {
-      "en": "Science and Technology Development Fund, Macau SAR, under Grant 0079/2025/AFJ (Participant)",
-      "zh": "澳门特别行政区科学技术发展基金 0079/2025/AFJ(参与)"
-    },
-    {
-      "en": "Innovative Entrepreneurial Training Plan Program of College Students in Chongqing (Project lead)",
-      "zh": "重庆市大学生创新创业训练计划项目(主持)"
+      "en": "Innovative Entrepreneurial Training Plan Program of College Students in Chongqing",
+      "zh": "重庆市大学生创新创业训练计划项目",
+      "role": "Project lead",
+      "grants": []
     }
   ]
 }

@@ -39,26 +39,31 @@
     {% for paper in featured %}
     <article class="featured-paper">
       {% if paper.image %}
-      <a class="featured-image" href="{% if paper.url %}{{ paper.url }}{% else %}{{ paper.image | relative_url }}{% endif %}" target="_blank" rel="noopener noreferrer" aria-label="{% unless paper.url %}View figure: {% endunless %}{{ paper.title | escape }}"><img src="{{ paper.image | relative_url }}" alt="{{ paper.title | escape }} — research overview" width="640" height="360" loading="lazy" decoding="async"><span class="image-arrow" aria-hidden="true"><span class="link-arrow">↗</span></span></a>
+      <a class="featured-image" href="{{ paper.image | relative_url }}" target="_blank" rel="noopener noreferrer" aria-label="View figure: {{ paper.title | escape }}"><img src="{{ paper.image | relative_url }}" alt="{{ paper.title | escape }} — research overview" width="640" height="360" loading="lazy" decoding="async"><span class="image-arrow" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.7" fill="none"><path d="M3 8V3h5m4 0h5v5M3 12v5h5m4 0h5v-5"/></svg></span></a>
       {% else %}
       <div class="featured-image paper-cover" aria-hidden="true"><span>{{ paper.cover_title | escape }}</span></div>
       {% endif %}
       <div class="featured-meta"><span>{{ paper.badge }}</span><span class="lang-en">{{ paper.category_en }}</span><span class="lang-zh">{{ paper.category_zh }}</span></div>
-      <div class="featured-tags publication-tags">{% for tag in paper.tags %}{% if tag == 'CAS Q1' %}<span class="lang-en">CAS Q1</span><span class="lang-zh">中科院一区</span>{% else %}<span>{{ tag | replace: 'CCF ', 'CCF-' }}</span>{% endif %}{% endfor %}</div>
+      <div class="featured-tags publication-tags">{% include academic-tags.html tags=paper.tags %}</div>
       <h3>{% if paper.url %}<a href="{{ paper.url }}" target="_blank" rel="noopener noreferrer">{{ paper.title }}</a>{% else %}{{ paper.title }}{% endif %}</h3>
-      <div class="paper-links">{% if paper.project %}<a href="{{ paper.project }}" target="_blank" rel="noopener noreferrer">Project <span class="link-arrow" aria-hidden="true">↗</span></a><a href="{{ paper.paper }}" target="_blank" rel="noopener noreferrer">Paper <span class="link-arrow" aria-hidden="true">↗</span></a><a href="{{ paper.code }}" target="_blank" rel="noopener noreferrer">Code <span class="link-arrow" aria-hidden="true">↗</span></a>{% elsif paper.url %}<a href="{{ paper.url }}" target="_blank" rel="noopener noreferrer">Paper <span class="link-arrow" aria-hidden="true">↗</span></a>{% endif %}</div>
+      {% include academic-links.html paper=paper %}
     </article>
     {% endfor %}
   </div>
   <div class="work-footer">
     <p><span class="lang-en">{{ featured.size }} selected papers<span class="work-swipe-hint"> · Swipe to explore</span></span><span class="lang-zh">{{ featured.size }} 篇代表作<span class="work-swipe-hint"> · 左右滑动查看</span></span></p>
     <div class="work-nav" hidden>
+      <span class="work-counter" aria-live="polite"></span>
       <button type="button" id="work-previous" aria-label="Previous papers" aria-controls="selected-work-track" disabled><span class="link-arrow arrow-left" aria-hidden="true">←</span></button>
       <button type="button" id="work-next" aria-label="Next papers" aria-controls="selected-work-track"><span class="link-arrow arrow-right" aria-hidden="true">→</span></button>
     </div>
   </div>
 </section>
 {% include academic-publications.html %}
+<dialog id="figure-preview" aria-labelledby="figure-title">
+  <form method="dialog"><p id="figure-title"></p><button autofocus><span class="sr-only lang-en">Close</span><span class="sr-only lang-zh">关闭</span>×</button></form>
+  <a target="_blank" rel="noopener noreferrer"><img alt=""></a>
+</dialog>
 {% include academic-experience.html %}
 <section class="contact-section wrap" id="contact" aria-labelledby="contact-heading">
   <div class="contact-heading"><p class="eyebrow section-index">05</p><h2 id="contact-heading"><span class="lang-en">{{ contact_section.title | escape }}</span><span class="lang-zh">{{ contact_section.title_zh }}</span></h2></div>

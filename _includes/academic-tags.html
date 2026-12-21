@@ -1,0 +1,7 @@
+{%- for tag in include.tags -%}
+  {%- if tag == 'CAS Q1' -%}
+    <span class="rank-cas lang-en">CAS Q1</span><span class="rank-cas lang-zh">中科院一区</span>
+  {%- else -%}
+    <span{% if tag == 'CCF A' %} class="rank-a"{% endif %}>{{ tag | replace: 'CCF ', 'CCF-' }}</span>
+  {%- endif -%}
+{%- endfor -%}

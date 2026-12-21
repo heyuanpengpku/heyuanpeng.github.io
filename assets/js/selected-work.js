@@ -6,7 +6,17 @@
   if (!track || !previous || !next) return;
   const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 
+  const counter = document.querySelector(".work-counter");
+  const cards = track.querySelectorAll(".featured-paper");
+  const format = n => String(n).padStart(2, "0");
   function updateControls() {
+    const gap = parseFloat(getComputedStyle(track).columnGap) || 0;
+    const stride = cards[0].getBoundingClientRect().width + gap;
+    const start = Math.round(track.scrollLeft / stride) + 1;
+    const count = Math.round((track.clientWidth + gap) / stride);
+    const range = count > 1 ? format(start) + " – " + format(start + count - 1) : format(start);
+    const text = range + " / " + format(cards.length);
+    if (counter.textContent !== text) counter.textContent = text;
     const maximum = track.scrollWidth - track.clientWidth;
     previous.disabled = track.scrollLeft <= 2;
     next.disabled = track.scrollLeft >= maximum - 2;

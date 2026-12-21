@@ -87,14 +87,24 @@
   yearButtons.forEach((button) =>
     button.addEventListener("click", () => {
       selectedYear = button.dataset.year;
+      if (button.parentElement.scrollWidth > button.parentElement.clientWidth)
+        button.scrollIntoView({ inline: "nearest", block: "nearest" });
       expanded = false;
       filterPublications();
     }),
   );
   search.addEventListener("input", filterPublications);
   showButton.addEventListener("click", () => {
+    const motion = !matchMedia("(prefers-reduced-motion: reduce)").matches;
     expanded = !expanded;
     filterPublications();
+    if (motion && rows[0]?.animate) {
+      rows.slice(expanded ? previewCount : 0, expanded ? previewCount + 5 : previewCount)
+        .forEach((row, i) => row.animate(
+          [{opacity: 0.2, transform: "translateY(6px)"}, {opacity: 1, transform: "none"}],
+          {duration: 250, delay: i * 35, fill: "backwards"}
+        ));
+    }
     if (!expanded)
       document
         .getElementById("publications")
@@ -159,6 +169,8 @@
   const navigation = Array.from(document.querySelectorAll(".desktop-nav a"))
     .map((link) => ({ link, section: document.querySelector(link.hash) }))
     .filter((item) => item.section);
+  const nav = document.querySelector(".desktop-nav");
+  const headerBar = document.querySelector(".site-header");
   let navigationFrame = 0;
   function updateNavigation() {
     navigationFrame = 0;
@@ -175,6 +187,7 @@
       0,
       document.documentElement.scrollHeight - window.innerHeight,
     );
+    headerBar.style.setProperty("--progress", Math.max(0, Math.min(1, window.scrollY / (maxScroll || 1))));
     const starts = navigation.map(
       (item) =>
         item.section.getBoundingClientRect().top + window.scrollY - threshold,
@@ -195,6 +208,9 @@
     navigation.forEach((item, index) => {
       if (window.scrollY >= starts[index] - 1) active = item;
     });
+    nav.style.setProperty("--active-left", active.link.offsetLeft + "px");
+    nav.style.setProperty("--active-width", active.link.offsetWidth + "px");
+    nav.classList.toggle("has-marker", active.link.offsetWidth > 0);
     document
       .querySelectorAll(".desktop-nav a, .mobile-nav a")
       .forEach((link) => {
@@ -213,6 +229,7 @@
   window.addEventListener("resize", scheduleNavigationUpdate);
   document.addEventListener("site-language-change", scheduleNavigationUpdate);
   if ("ResizeObserver" in window) {
+    new ResizeObserver(scheduleNavigationUpdate).observe(nav);
     new ResizeObserver(scheduleNavigationUpdate).observe(
       document.getElementById("main"),
     );

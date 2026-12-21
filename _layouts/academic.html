@@ -37,6 +37,15 @@
         {% endfor %}
       </nav>
       <div class="header-actions">
+        <label class="theme-picker" hidden>
+          <span class="sr-only lang-en">Appearance</span><span class="sr-only lang-zh">外观</span>
+          <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+            <g class="auto-icon"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 0 0 18Z" fill="currentColor"/></g>
+            <g class="light-icon"><circle cx="12" cy="12" r="4"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></g>
+            <path class="dark-icon" d="M21 14A9 9 0 0 1 10 3a9 9 0 1 0 11 11Z"/>
+          </svg>
+          <select id="theme-mode"><option value="auto">Automatic</option><option value="light">Light</option><option value="dark">Dark</option></select>
+        </label>
         <button class="language-button" id="site-lang-toggle" type="button" aria-label="Switch to Chinese"><span class="lang-en">中文</span><span class="lang-zh">EN</span></button>
         <button class="menu-button" type="button" aria-expanded="false" aria-controls="mobile-nav"><span class="lang-en">Menu</span><span class="lang-zh">菜单</span><span aria-hidden="true">＋</span></button>
       </div>

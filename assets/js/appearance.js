@@ -62,3 +62,50 @@
   });
   window.addEventListener("beforeprint", finishAnimations);
 })();
+
+(() => {
+  const dialog = document.getElementById("figure-preview");
+  if (!dialog?.showModal) return;
+  const image = dialog.querySelector("img");
+  const title = dialog.querySelector("#figure-title");
+  document.querySelectorAll("a.featured-image, a.publication-thumbnail, a.figure-link").forEach(link => {
+    link.setAttribute("aria-haspopup", "dialog");
+    link.addEventListener("click", event => {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      title.textContent = link.closest("article").querySelector("h3").textContent;
+      image.alt = title.textContent;
+      image.parentElement.href = link.href;
+      image.src = link.href;
+      dialog.showModal();
+    });
+  });
+  dialog.addEventListener("click", event => {
+    if (event.target === dialog) dialog.close();
+  });
+  dialog.addEventListener("close", () => image.removeAttribute("src"));
+})();
+
+// Only animate a visual copy. The verified values stay in the DOM and live region.
+(() => {
+  const metrics = document.querySelector(".metrics");
+  const reduced = matchMedia("(prefers-reduced-motion: reduce)");
+  if (!metrics || reduced.matches || !window.IntersectionObserver) return;
+  const observer = new IntersectionObserver(entries => {
+    if (!entries[0].isIntersecting) return;
+    observer.disconnect();
+    const start = performance.now();
+    const numbers = metrics.querySelectorAll(".metric-number");
+    function render(now) {
+      const t = Math.min(1, (now - start) / 460);
+      numbers.forEach(number => {
+        const value = Number(number.textContent);
+        if (t >= 1 || reduced.matches || !Number.isFinite(value)) delete number.dataset.count;
+        else number.dataset.count = Math.round(value * (1 - (1 - t) ** 3));
+      });
+      if (t < 1 && !reduced.matches) requestAnimationFrame(render);
+    }
+    requestAnimationFrame(render);
+  });
+  observer.observe(metrics);
+})();
