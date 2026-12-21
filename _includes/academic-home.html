@@ -46,7 +46,7 @@
       <div class="featured-meta"><span>{{ paper.badge }}</span><span class="lang-en">{{ paper.category_en }}</span><span class="lang-zh">{{ paper.category_zh }}</span></div>
       <div class="featured-tags publication-tags">{% include academic-tags.html tags=paper.tags %}</div>
       <h3>{% if paper.url %}<a href="{{ paper.url }}" target="_blank" rel="noopener noreferrer">{{ paper.title }}</a>{% else %}{{ paper.title }}{% endif %}</h3>
-      {% include academic-links.html paper=paper %}
+      {% include academic-links.html paper=paper hide_figure=true %}
     </article>
     {% endfor %}
   </div>
