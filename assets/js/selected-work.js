@@ -7,13 +7,18 @@
   const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 
   const counter = document.querySelector(".work-counter");
+  const meter = document.querySelector(".work-meter");
   const cards = track.querySelectorAll(".featured-paper");
   const format = n => String(n).padStart(2, "0");
   function updateControls() {
     const gap = parseFloat(getComputedStyle(track).columnGap) || 0;
     const stride = cards[0].getBoundingClientRect().width + gap;
-    const start = Math.round(track.scrollLeft / stride) + 1;
-    const count = Math.round((track.clientWidth + gap) / stride);
+    if (!stride || !track.clientWidth) return;
+    const count = Math.min(cards.length, Math.round((track.clientWidth + gap) / stride));
+    const start = 1 + Math.max(0, Math.min(cards.length - count, Math.round(track.scrollLeft / stride)));
+    meter.hidden = cards.length <= count;
+    meter.style.setProperty("--visible", count / cards.length);
+    meter.style.setProperty("--position", (start - 1) / count);
     const range = count > 1 ? format(start) + " – " + format(start + count - 1) : format(start);
     const text = range + " / " + format(cards.length);
     if (counter.textContent !== text) counter.textContent = text;

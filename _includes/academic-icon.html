@@ -1,0 +1,12 @@
+<svg class="ui-icon icon-{{ include.name }}{% if include.motion %} link-arrow{% endif %}" width="20" height="20" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true" focusable="false">
+  {%- case include.name -%}
+    {%- when "external" -%}<path d="M4 16 16 4M5 4h11v11"/>
+    {%- when "left" -%}<path d="M17 10H3m6-6-6 6 6 6"/>
+    {%- when "right" -%}<path d="M3 10h14m-6-6 6 6-6 6"/>
+    {%- when "up" -%}<path d="M10 17V3m-6 6 6-6 6 6"/>
+    {%- when "search" -%}<circle cx="8.5" cy="8.5" r="5.75"/><path d="m13 13 4.25 4.25"/>
+    {%- when "expand" -%}<path d="M3 8V3h5m4 0h5v5M3 12v5h5m4 0h5v-5"/>
+    {%- when "plus" -%}<path d="M4 10h12"/><path class="vertical" d="M10 4v12"/>
+    {%- when "menu" -%}<path d="M3 7h14"/><path d="M3 13h14"/>
+  {%- endcase -%}
+</svg>

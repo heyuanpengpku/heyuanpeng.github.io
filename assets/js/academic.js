@@ -45,11 +45,7 @@
       : expanded
         ? "Show fewer publications"
         : `View all ${rows.length} publications`;
-    const showArrow = document.createElement("span");
-    showArrow.className = `link-arrow ${expanded ? "arrow-up" : "arrow-down"}`;
-    showArrow.setAttribute("aria-hidden", "true");
-    showArrow.textContent = expanded ? "↑" : "↓";
-    showButton.replaceChildren(document.createTextNode(showLabel), showArrow);
+    showButton.querySelector(".show-label").textContent = showLabel;
     status.hidden = false;
     status.textContent = isChinese()
       ? `显示 ${visible.size} 篇，共 ${matches.length} 篇${filtered ? "符合筛选条件" : "论文"}`
