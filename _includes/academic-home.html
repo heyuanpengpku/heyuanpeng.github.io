@@ -61,7 +61,15 @@
 </section>
 {% include academic-publications.html %}
 <dialog id="figure-preview" aria-labelledby="figure-title">
-  <form method="dialog"><p id="figure-title"></p><button autofocus><span class="sr-only lang-en">Close</span><span class="sr-only lang-zh">关闭</span>×</button></form>
+  <form method="dialog">
+    <p id="figure-title"></p>
+    <button type="submit" autofocus>
+      <span class="sr-only lang-en">Close</span><span class="sr-only lang-zh">关闭</span>
+      <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true">
+        <path d="M5 5L15 15M15 5L5 15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+    </button>
+  </form>
   <a target="_blank" rel="noopener noreferrer"><img alt=""></a>
 </dialog>
 {% include academic-experience.html %}
